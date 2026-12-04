@@ -1,0 +1,8 @@
+{
+  "name": "Remix 墨声听书 · MoSheng Reader",
+  "description": "本地小说阅读与微软神经语音听书应用，支持 TXT/EPUB 自动编码识别、Material Design 3 护眼排版、断点续读及完整 Android Kotlin Jetpack Compose APK 源码导出。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
